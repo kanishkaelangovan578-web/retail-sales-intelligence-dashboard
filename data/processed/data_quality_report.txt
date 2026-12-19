@@ -1,0 +1,37 @@
+RETAIL SALES DATA QUALITY REPORT
+========================================
+
+Original rows: 9993
+Original columns: 13
+Duplicate rows removed: 17
+Cleaned rows: 9976
+
+Missing values:
+Ship Mode       0
+Segment         0
+Country         0
+City            0
+State           0
+Postal Code     0
+Region          0
+Category        0
+Sub-Category    0
+Sales           0
+Quantity        0
+Discount        0
+Profit          0
+
+Data types:
+Ship Mode           str
+Segment             str
+Country             str
+City                str
+State               str
+Postal Code       int64
+Region              str
+Category            str
+Sub-Category        str
+Sales           float64
+Quantity          int64
+Discount        float64
+Profit          float64

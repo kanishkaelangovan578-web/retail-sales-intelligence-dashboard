@@ -1,0 +1,36 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Secrets and environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# SQLite database (can be regenerated)
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Temporary files
+*.log
+*.tmp
+
+# Python test cache
+.pytest_cache/
+.mypy_cache/
